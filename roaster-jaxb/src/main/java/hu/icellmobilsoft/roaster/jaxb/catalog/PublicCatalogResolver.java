@@ -35,7 +35,7 @@ import hu.icellmobilsoft.coffee.se.logging.Logger;
 /**
  * Implements CatalogResolver. <br>
  * This class implements a SAX EntityResolver, StAX XMLResolver, Schema Validation LSResourceResolver and Transform URIResolver. See
- * {@link javax.xml.catalog.Util} {@link javax.xml.catalog.CatalogResolverImpl}
+ * {@code javax.xml.catalog.Util} {@code javax.xml.catalog.CatalogResolverImpl}
  *
  * @author imre.scheffer
  * @author mark.petrenyi
