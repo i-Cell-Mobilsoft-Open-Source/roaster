@@ -41,7 +41,6 @@ import hu.icellmobilsoft.coffee.tool.utils.json.JsonUtil;
 import hu.icellmobilsoft.roaster.api.TestSuiteGroup;
 import hu.icellmobilsoft.roaster.redis.JedisConnectionCache;
 import hu.icellmobilsoft.roaster.redis.RedisHandler;
-import hu.icellmobilsoft.roaster.weldunit.BaseWeldUnitType;
 import redis.clients.jedis.Jedis;
 import redis.clients.jedis.Protocol;
 import redis.clients.jedis.UnifiedJedis;
@@ -55,20 +54,19 @@ import redis.clients.jedis.UnifiedJedis;
 @Tag(TestSuiteGroup.INTEGRATION)
 @TestInstance(TestInstance.Lifecycle.PER_CLASS)
 @DisplayName("Testing RedisHandler")
-class RedisHandlerIT extends BaseWeldUnitType {
+class RedisHandlerIT {
 
     public static final String REDIS_KONFIG_KEY = "test";
     public static final String TEST_KEY = "testKey";
     public static final String TEST_VALUE = "test value";
 
     @AutoClose
-    public static final GenericContainer<?> REDIS_SERVER = new GenericContainer<>(DockerImageName.parse("redis:alpine3.16")).withExposedPorts(6379)
+    public static final GenericContainer<?> REDIS_SERVER = new GenericContainer<>(DockerImageName.parse("redis:8.12.2")).withExposedPorts(6379)
             .withAccessToHost(true);
 
     private static RedisContainer redisCache;
 
-    @Inject
-    private RedisHandler redisHandler;
+    private final RedisHandler redisHandler = new RedisHandler();
 
     @BeforeAll
     static void beforeAll() {
