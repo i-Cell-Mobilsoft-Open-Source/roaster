@@ -4,7 +4,7 @@
 	<parent>
 		<groupId>hu.icellmobilsoft.pom</groupId>
 		<artifactId>parent-oss-pom</artifactId>
-		<version>1.5.0</version>
+		<version>1.6.0</version>
 	</parent>
 
 	<groupId>hu.icellmobilsoft.roaster</groupId>
@@ -41,6 +41,7 @@
     </modules>
 
 	<properties>
+		<maven.compiler.release>17</maven.compiler.release>
 		<project.scm.id>icell-github-server</project.scm.id>
 		<jacoco.ut.execution.data.file>${project.build.directory}/coverage-reports/jacoco-ut.exec</jacoco.ut.execution.data.file>
 		<jacoco.it.execution.data.file>${project.build.directory}/coverage-reports/jacoco-it.exec</jacoco.it.execution.data.file>

@@ -35,7 +35,7 @@ import hu.icellmobilsoft.coffee.se.api.exception.BaseException;
  * @since 2.7.0
  */
 class JaxbToolTest {
-    private static final String TEST_XML = "<BaseResponse xmlns=\"http://common.dto.coffee.icellmobilsoft.hu/commonservice\">\n" //
+    private static final String TEST_XML = "<BaseResponse xmlns=\"http://common.dto.coffee.icellmobilsoft.hu/commonservice\" xmlns:ns2=\"http://common.dto.coffee.icellmobilsoft.hu/commonentity\" xmlns:ns3=\"http://common.dto.coffee.icellmobilsoft.hu/config/evict\">\n" //
             + "    <message>hello</message>\n" //
             + "</BaseResponse>";
     private static final String SCHEMA_PATH = "xsd/hu/icellmobilsoft/coffee/dto/common/commonservice.xsd";
